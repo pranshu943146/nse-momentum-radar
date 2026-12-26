@@ -1,0 +1,67 @@
+{
+  "history_years": 5,
+  "backtest_years": 3,
+  "tracker_start_date": "2026-12-18",
+  "rsi_period": 14,
+  "min_monthly_bars": 15,
+  "momentum_lookback_days": 21,
+  "rs_lookback_days": 63,
+  "download_workers": 8,
+  "benchmark_index_name": "Nifty 50",
+  "index_names": [
+    "Nifty 50",
+    "Nifty Next 50",
+    "Nifty Midcap 150",
+    "Nifty Smallcap 250",
+    "Nifty Microcap 250",
+    "Nifty 500"
+  ],
+  "repo_url": "https://github.com/pranshu943146/nse-momentum-radar",
+  "site_url": "https://pranshu943146.github.io/nse-momentum-radar/",
+  "universes": [
+    { "key": "NIFTY_50", "label": "Nifty 50", "file": "ind_nifty50list.csv" },
+    { "key": "NIFTY_NEXT_50", "label": "Nifty Next 50", "file": "ind_niftynext50list.csv" },
+    { "key": "NIFTY_MIDCAP_150", "label": "Nifty Midcap 150", "file": "ind_niftymidcap150list.csv" },
+    { "key": "NIFTY_SMALLCAP_250", "label": "Nifty Smallcap 250", "file": "ind_niftysmallcap250list.csv" },
+    { "key": "NIFTY_MICROCAP_250", "label": "Nifty Microcap 250", "file": "ind_niftymicrocap250_list.csv" },
+    { "key": "NIFTY_500", "label": "Nifty 500", "file": "ind_nifty500list.csv" }
+  ],
+  "screens": [
+    {
+      "id": "gfs",
+      "label": "GFS RSI(14)",
+      "short_label": "GFS",
+      "description": "Grandfather-Father-Son: monthly and weekly trend are up while the daily RSI has pulled back near 40. Matches are recorded in the cumulative GFS tracker.",
+      "monthly_min": 60.0,
+      "weekly_min": 50.0,
+      "daily_min": 38.0,
+      "daily_max": 43.0,
+      "rs_min": null,
+      "rs_min_overrides": {}
+    },
+    {
+      "id": "momentum",
+      "label": "Momentum 55/60",
+      "short_label": "Momentum",
+      "description": "Momentum screen: monthly RSI above 55, weekly RSI above 60, daily RSI pulled back to 38-43 and the stock outperforming the Nifty 50 over three months.",
+      "monthly_min": 55.0,
+      "weekly_min": 60.0,
+      "daily_min": 38.0,
+      "daily_max": 43.0,
+      "rs_min": 0.0,
+      "rs_min_overrides": { "NIFTY_MIDCAP_150": null }
+    }
+  ],
+  "backtest": {
+    "screen": "gfs",
+    "universe": "ALL",
+    "hold_days": 21,
+    "stop_lookback_days": 10,
+    "use_stop_loss": true,
+    "max_positions": 10,
+    "rank_by": "monthly_rsi",
+    "cost_bps": 10,
+    "initial_capital": 10000000
+  },
+  "tracker_screen": "gfs"
+}

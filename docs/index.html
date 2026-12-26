@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NSE Momentum Radar — GFS RSI + Momentum Screener</title>
+  <meta name="description" content="Open-source NSE momentum screener: GFS RSI(14) and momentum scans across Nifty 50, Next 50, Midcap 150, Smallcap 250, Microcap 250 and Nifty 500 using public end-of-day bhavcopy data.">
+  <meta name="theme-color" content="#07110f">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar" id="top">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="NSE Momentum Radar home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="34" height="34">
+            <circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="2" opacity=".28"/>
+            <circle cx="32" cy="32" r="17" fill="none" stroke="currentColor" stroke-width="2" opacity=".22"/>
+            <circle cx="32" cy="32" r="8" fill="none" stroke="currentColor" stroke-width="2" opacity=".3"/>
+            <path d="M32 32 L32 6 A26 26 0 0 1 54 18 Z" fill="currentColor" opacity=".22"/>
+            <path d="M32 32 L32 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="43" cy="22" r="3.4" fill="#fbbf24"/>
+            <circle cx="32" cy="32" r="3" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong>NSE Momentum Radar</strong>
+          <small>GFS RSI · public NSE data</small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="Sections">
+        <a href="#screener">Screener</a>
+        <a href="#tracker">Tracker</a>
+        <a href="#backtest">Backtest</a>
+        <a href="#history">History</a>
+      </nav>
+      <div class="asof" title="Latest NSE trading session with a bhavcopy file">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>As of <strong id="asOf">—</strong></span>
+        <span class="asof-sub" id="generatedAt"></span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <div class="alert" id="loadError" role="alert" hidden></div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero wrap" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span>Public NSE end-of-day data · Nifty 50 → Microcap 250</p>
+        <h1 id="heroTitle">GFS RSI momentum,<br><em>scanned every trading day.</em></h1>
+        <p class="lede">Monthly and weekly trend strength with a daily RSI pullback. Two transparent screens run after every NSE close — long-term trend up, medium-term trend up, daily RSI cooled to the 38–43 zone.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#screener">View today's matches</a>
+          <a class="btn ghost" href="data/downloads/gfs_tracker.xlsx" download>Download tracker <span class="btn-ext">.xlsx</span></a>
+        </div>
+        <p class="hero-note">Weekdays ~19:00 IST via GitHub Actions. Exchange holidays are skipped automatically — no row is ever forward-filled onto a non-trading day.</p>
+      </div>
+      <div class="hero-visual">
+        <div class="radar-card">
+          <div class="radar-art" aria-hidden="true">
+            <svg viewBox="0 0 300 300" role="presentation">
+              <defs>
+                <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#2dd4bf" stop-opacity=".22"/>
+                  <stop offset="55%" stop-color="#2dd4bf" stop-opacity=".05"/>
+                  <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#2dd4bf" stop-opacity=".5"/>
+                  <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <circle cx="150" cy="150" r="138" fill="url(#radarGlow)"/>
+              <g fill="none" stroke="#1e4a43" stroke-width="1.2">
+                <circle cx="150" cy="150" r="128"/>
+                <circle cx="150" cy="150" r="96" stroke-dasharray="2 5"/>
+                <circle cx="150" cy="150" r="64"/>
+                <circle cx="150" cy="150" r="32"/>
+                <path d="M150 22 V278 M22 150 H278" stroke="#173d37"/>
+                <path d="M59 59 L241 241 M241 59 L59 241" stroke="#12332e" stroke-dasharray="2 5"/>
+              </g>
+              <g class="radar-sweep">
+                <path d="M150 150 L150 22 A128 128 0 0 1 241 59 Z" fill="url(#sweep)"/>
+                <path d="M150 150 L150 22" stroke="#5eead4" stroke-width="2" stroke-linecap="round"/>
+              </g>
+              <g class="radar-blips">
+                <circle cx="203" cy="96" r="5" fill="#fbbf24"/>
+                <circle cx="203" cy="96" r="10" fill="none" stroke="#fbbf24" stroke-opacity=".35"/>
+                <circle cx="92" cy="118" r="4" fill="#2dd4bf"/>
+                <circle cx="92" cy="118" r="9" fill="none" stroke="#2dd4bf" stroke-opacity=".3"/>
+                <circle cx="182" cy="196" r="3.4" fill="#2dd4bf"/>
+                <circle cx="124" cy="208" r="3" fill="#94a3b8" opacity=".7"/>
+                <circle cx="150" cy="150" r="4" fill="#e2f8f4"/>
+              </g>
+            </svg>
+            <span class="radar-label radar-label-a">Monthly</span>
+            <span class="radar-label radar-label-b">Weekly</span>
+            <span class="radar-label radar-label-c">Daily · 38–43</span>
+          </div>
+          <div class="hero-stats" id="heroStats" aria-live="polite">
+            <div class="stat skeleton"></div>
+            <div class="stat skeleton"></div>
+            <div class="stat skeleton"></div>
+            <div class="stat skeleton"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Index strip -->
+    <section class="index-strip" aria-label="Index snapshot on the latest trading day">
+      <div class="wrap index-strip-inner" id="indexStrip"></div>
+    </section>
+
+    <!-- How it works -->
+    <section class="wrap section" id="how">
+      <div class="section-head">
+        <p class="eyebrow"><span class="eyebrow-line"></span>The playbook</p>
+        <h2>Two lenses on the same pullback</h2>
+        <p class="section-lede">Both screens look for a strong higher-timeframe trend while the daily RSI cools. Monthly and weekly rules are evaluated on Wilder RSI(14) of <strong>completed / forming period closes</strong>; the current week and month use the latest close.</p>
+      </div>
+      <div class="screen-cards" id="screenCards"></div>
+      <p class="fineprint"><strong>Definitions.</strong> Weekly closes are the last trading day of each W-FRI week; monthly closes are the last trading day of each month. Wilder RSI seed = simple mean of the first 14 changes. <strong>1M momentum is a self-computed proxy</strong> — percentage price change over the last 21 trading sessions — not StockEdge's MS1M metric. 3M relative strength is the stock's 63-session return minus the Nifty 50's return, in percentage points. Minimum 15 monthly closes for eligibility.</p>
+    </section>
+
+    <!-- Screener -->
+    <section class="wrap section" id="screener">
+      <div class="section-head section-head-row">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>Live screener</p>
+          <h2 id="screenerTitle">Screener</h2>
+          <p class="section-lede" id="screenerSub">Loading the latest scan…</p>
+        </div>
+        <div class="section-actions">
+          <a class="btn small ghost" id="dlCurrentCsv" href="data/downloads/latest_gfs_matches.csv" download>Download matches CSV</a>
+        </div>
+      </div>
+
+      <div class="control-bar">
+        <div class="segmented" id="screenTabs" role="tablist" aria-label="Screen"></div>
+        <div class="segmented universe-tabs" id="universeTabs" role="tablist" aria-label="Universe"></div>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search" for="searchInput">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="searchInput" type="search" placeholder="Search symbol, company or industry…" autocomplete="off" spellcheck="false">
+        </label>
+        <div class="chips" id="viewChips" role="group" aria-label="Result filter">
+          <button type="button" class="chip is-active" data-view="matches">Matches <span class="chip-count" id="cntMatches">0</span></button>
+          <button type="button" class="chip" data-view="near">Near misses <span class="chip-count" id="cntNear">0</span></button>
+          <button type="button" class="chip" data-view="all">All scanned <span class="chip-count" id="cntAll">0</span></button>
+        </div>
+      </div>
+
+      <div class="rules-strip" id="rulesStrip"></div>
+
+      <div class="table-card">
+        <div class="table-scroll">
+          <table class="data-table" id="resultsTable">
+            <thead id="resultsHead"></thead>
+            <tbody id="resultsBody"></tbody>
+          </table>
+        </div>
+        <div class="empty-state" id="resultsEmpty" hidden></div>
+        <div class="table-foot">
+          <span id="resultsMeta"></span>
+          <span class="muted">Click a column heading to sort. Values are computed from NSE bhavcopy closes.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tracker -->
+    <section class="wrap section" id="tracker">
+      <div class="section-head section-head-row">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>Cumulative GFS tracker</p>
+          <h2>Every GFS match, day by day</h2>
+          <p class="section-lede">A running record of every stock that passed all GFS rules on a trading day — the same idea as the bundle's <code>GFS_Matched_Stocks.xlsx</code>. History before the first daily run is reconstructed from real NSE closes; recorded rows are preserved.</p>
+        </div>
+        <div class="section-actions">
+          <a class="btn small ghost" href="data/downloads/gfs_tracker.csv" download>CSV</a>
+          <a class="btn small primary-soft" href="data/downloads/gfs_tracker.xlsx" download>Excel tracker</a>
+        </div>
+      </div>
+      <div class="filter-bar filter-bar-single">
+        <label class="search" for="trackerSearch">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="trackerSearch" type="search" placeholder="Filter tracker by date, symbol, company or industry…" autocomplete="off" spellcheck="false">
+        </label>
+      </div>
+      <div class="table-card">
+        <div class="table-scroll">
+          <table class="data-table compact" id="trackerTable">
+            <thead>
+              <tr>
+                <th>Matched date</th>
+                <th>Stock</th>
+                <th class="num">Close</th>
+                <th class="num">Daily RSI</th>
+                <th class="num">Weekly RSI</th>
+                <th class="num">Monthly RSI</th>
+                <th class="num">1M mom</th>
+                <th>Criteria matched</th>
+                <th>Matched in</th>
+              </tr>
+            </thead>
+            <tbody id="trackerBody"></tbody>
+          </table>
+        </div>
+        <div class="empty-state" id="trackerEmpty" hidden></div>
+        <div class="table-foot">
+          <span id="trackerMeta"></span>
+          <span class="muted">Only NSE trading days appear here. Holidays and weekends are never added.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Backtest -->
+    <section class="wrap section" id="backtest">
+      <div class="section-head section-head-row">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>Strategy lab</p>
+          <h2>GFS backtest <span class="pill amber">Survivorship-biased simulation</span></h2>
+          <p class="section-lede">Signal at the close, enter at the next session's open, exit on the prior swing-low stop or after the holding period. Costs are charged on both sides. Educational only — not investment advice.</p>
+        </div>
+        <div class="section-actions" id="backtestParams"></div>
+      </div>
+      <div id="backtestBody">
+        <div class="loading-card">Loading backtest…</div>
+      </div>
+    </section>
+
+    <!-- History -->
+    <section class="wrap section" id="history">
+      <div class="section-head">
+        <p class="eyebrow"><span class="eyebrow-line"></span>Dated archive</p>
+        <h2>Trading-day history</h2>
+        <p class="section-lede">Every run writes dated CSV and JSON snapshots. Open a date to inspect or download what the screens showed after that close.</p>
+      </div>
+      <div class="table-card">
+        <div class="table-scroll">
+          <table class="data-table compact" id="historyTable">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th class="num">GFS matches</th>
+                <th class="num">Momentum matches</th>
+                <th>Symbols (GFS)</th>
+                <th>Downloads</th>
+              </tr>
+            </thead>
+            <tbody id="historyBody"></tbody>
+          </table>
+        </div>
+        <div class="empty-state" id="historyEmpty" hidden>No history yet.</div>
+      </div>
+    </section>
+
+    <!-- Method / disclaimer -->
+    <section class="wrap section method-section" aria-labelledby="methodTitle">
+      <div class="method-card">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>Method &amp; data</p>
+          <h2 id="methodTitle">How this is built</h2>
+          <p>Prices come from NSE's public daily security-wise bhavcopy (<code>sec_bhavdata_full</code>, EQ series); index closes come from <code>ind_close_all</code>; universes are NSE's published index constituent files. Every row is computed from actual trading sessions — no synthetic prices, no holiday fills.</p>
+          <p>The archive occasionally serves the previous session's bhavcopy for a holiday URL. This project checks the file's own <code>DATE1</code> / <code>Index Date</code> column and discards any mismatch, so a non-trading day can never enter the cache or the tracker.</p>
+        </div>
+        <div class="method-grid">
+          <div><span>Field</span><strong>Wilder RSI(14)</strong></div>
+          <div><span>Monthly bar</span><strong>Last trading day of month</strong></div>
+          <div><span>Weekly bar</span><strong>Last trading day of W-FRI week</strong></div>
+          <div><span>Daily band</span><strong>38–43 inclusive</strong></div>
+          <div><span>Momentum</span><strong>21-session % change</strong></div>
+          <div><span>Schedule</span><strong>Weekdays 13:30 UTC (19:00 IST)</strong></div>
+        </div>
+      </div>
+      <div class="disclaimer">
+        <strong>Disclaimer.</strong> NSE Momentum Radar is an open-source, educational research tool built exclusively on public end-of-day data. It is not SEBI-registered investment advice, a recommendation to buy or sell any security, or a promise of returns. Backtests use current index constituents over the whole window and therefore suffer from survivorship bias; they also ignore dividends, corporate-action adjustments, taxes, and slippage beyond the modelled cost. Verify every figure independently before making any financial decision.
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>NSE Momentum Radar</strong>
+        <p>Public NSE data · <a href="data/downloads/gfs_tracker.xlsx" download>Excel tracker</a> · <a href="data/downloads/latest_gfs_matches.csv" download>Latest GFS CSV</a> · <a href="data/history/index.json" target="_blank" rel="noopener">History index JSON</a></p>
+      </div>
+      <div class="footer-meta" id="footerMeta">Data refreshes on weekdays after the NSE close.</div>
+    </div>
+  </footer>
+
+  <div class="chart-tooltip" id="chartTooltip" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
