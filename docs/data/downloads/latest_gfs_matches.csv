@@ -1,7 +1,7 @@
 Symbol,Name,Industry,Close,Date,Daily_RSI,Weekly_RSI,Monthly_RSI,Monthly_Closes,Momentum_1M_Pct,RS_3M_Pct,Matched_Universes,Criteria,Screen
-APOLLO,Apollo Micro Systems Ltd.,Capital Goods,413.65,2026-12-24,41.84,52.48,64.49,56,-1.49,-6.67,Nifty Microcap 250,Monthly 64.49 > 60; Weekly 52.48 > 50; Daily 41.84 in 38-43; Monthly closes 56 >= 15,gfs
-PAYTM,One 97 Communications Ltd.,Financial Services,1611.0,2026-12-24,38.65,51.11,61.93,61,-6.28,-19.58,Nifty Midcap 150; Nifty 500,Monthly 61.93 > 60; Weekly 51.11 > 50; Daily 38.65 in 38-43; Monthly closes 61 >= 15,gfs
-MAHABANK,Bank of Maharashtra,Financial Services,88.49,2026-12-24,41.37,51.48,61.36,61,-10.35,-0.97,Nifty Midcap 150; Nifty 500,Monthly 61.36 > 60; Weekly 51.48 > 50; Daily 41.37 in 38-43; Monthly closes 61 >= 15,gfs
-TVSMOTOR,TVS Motor Company Ltd.,Automobile and Auto Components,4240.0,2026-12-24,42.18,52.61,64.41,61,-8.03,-5.95,Nifty Next 50; Nifty 500,Monthly 64.41 > 60; Weekly 52.61 > 50; Daily 42.18 in 38-43; Monthly closes 61 >= 15,gfs
-SHYAMMETL,Shyam Metalics and Energy Ltd.,Capital Goods,1258.0,2026-12-24,41.31,61.12,69.76,61,-2.64,6.62,Nifty Smallcap 250; Nifty 500,Monthly 69.76 > 60; Weekly 61.12 > 50; Daily 41.31 in 38-43; Monthly closes 61 >= 15,gfs
-GABRIEL,Gabriel India Ltd.,Automobile and Auto Components,1413.1,2026-12-24,41.73,52.5,65.77,61,-5.91,-12.33,Nifty Smallcap 250; Nifty 500,Monthly 65.77 > 60; Weekly 52.50 > 50; Daily 41.73 in 38-43; Monthly closes 61 >= 15,gfs
+APOLLO,Apollo Micro Systems Ltd.,Capital Goods,410.1,2026-12-28,40.09,51.84,63.99,56,-4.36,-6.93,Nifty Microcap 250,Monthly 63.99 > 60; Weekly 51.84 > 50; Daily 40.09 in 38-43; Monthly closes 56 >= 15,gfs
+PAYTM,One 97 Communications Ltd.,Financial Services,1610.9,2026-12-28,38.64,51.1,61.93,61,-8.93,-17.54,Nifty Midcap 150; Nifty 500,Monthly 61.93 > 60; Weekly 51.10 > 50; Daily 38.64 in 38-43; Monthly closes 61 >= 15,gfs
+MAHABANK,Bank of Maharashtra,Financial Services,87.6,2026-12-28,40.32,50.72,60.76,61,-7.01,-4.14,Nifty Midcap 150; Nifty 500,Monthly 60.76 > 60; Weekly 50.72 > 50; Daily 40.32 in 38-43; Monthly closes 61 >= 15,gfs
+TVSMOTOR,TVS Motor Company Ltd.,Automobile and Auto Components,4250.0,2026-12-28,42.94,52.91,64.62,61,-6.6,-5.51,Nifty Next 50; Nifty 500,Monthly 64.62 > 60; Weekly 52.91 > 50; Daily 42.94 in 38-43; Monthly closes 61 >= 15,gfs
+SHYAMMETL,Shyam Metalics and Energy Ltd.,Capital Goods,1250.7,2026-12-28,39.92,60.19,69.19,61,-3.27,4.81,Nifty Smallcap 250; Nifty 500,Monthly 69.19 > 60; Weekly 60.19 > 50; Daily 39.92 in 38-43; Monthly closes 61 >= 15,gfs
+ANURAS,Anupam Rasayan India Ltd.,Chemicals,1320.0,2026-12-28,41.45,54.57,60.31,61,-0.34,2.32,Nifty Smallcap 250; Nifty 500,Monthly 60.31 > 60; Weekly 54.57 > 50; Daily 41.45 in 38-43; Monthly closes 61 >= 15,gfs

@@ -1,7 +1,29 @@
 {
-  "as_of": "2026-12-24",
-  "updated_at": "2026-12-26T20:09:14+05:30",
+  "as_of": "2026-12-28",
+  "updated_at": "2026-12-29T04:58:30+05:30",
   "dates": [
+    {
+      "date": "2026-12-28",
+      "generated_at": "2026-12-29T04:58:30+05:30",
+      "gfs_count": 6,
+      "momentum_count": 1,
+      "gfs_symbols": [
+        "APOLLO",
+        "PAYTM",
+        "MAHABANK",
+        "TVSMOTOR",
+        "SHYAMMETL",
+        "ANURAS"
+      ],
+      "momentum_symbols": [
+        "SHYAMMETL"
+      ],
+      "files": {
+        "json": "history/2026-12-28.json",
+        "gfs_csv": "history/gfs_matches_2026-12-28.csv",
+        "momentum_csv": "history/momentum_matches_2026-12-28.csv"
+      }
+    },
     {
       "date": "2026-12-24",
       "generated_at": "2026-12-26T20:09:14+05:30",

@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-29T04:58:30+05:30",
+  "source": "NSE public archive: sec_bhavdata_full (EQ) + ind_close_all index closes",
+  "counts": {
+    "gfs": 6,
+    "momentum": 1
+  },
+  "gfs_matches": [
+    {
+      "symbol": "APOLLO",
+      "name": "Apollo Micro Systems Ltd.",
+      "industry": "Capital Goods",
+      "close": 410.1,
+      "daily_rsi": 40.09,
+      "weekly_rsi": 51.84,
+      "monthly_rsi": 63.99,
+      "monthly_closes": 56,
+      "momentum_1m_pct": -4.36,
+      "rs_3m_pct": -6.93,
+      "matched_universes": [
+        "Nifty Microcap 250"
+      ],
+      "criteria": "Monthly 63.99 > 60; Weekly 51.84 > 50; Daily 40.09 in 38-43; Monthly closes 56 >= 15"
+    },
+    {
+      "symbol": "PAYTM",
+      "name": "One 97 Communications Ltd.",
+      "industry": "Financial Services",
+      "close": 1610.9,
+      "daily_rsi": 38.64,
+      "weekly_rsi": 51.1,
+      "monthly_rsi": 61.93,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -8.93,
+      "rs_3m_pct": -17.54,
+      "matched_universes": [
+        "Nifty Midcap 150",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 61.93 > 60; Weekly 51.10 > 50; Daily 38.64 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "MAHABANK",
+      "name": "Bank of Maharashtra",
+      "industry": "Financial Services",
+      "close": 87.6,
+      "daily_rsi": 40.32,
+      "weekly_rsi": 50.72,
+      "monthly_rsi": 60.76,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -7.01,
+      "rs_3m_pct": -4.14,
+      "matched_universes": [
+        "Nifty Midcap 150",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 60.76 > 60; Weekly 50.72 > 50; Daily 40.32 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "name": "TVS Motor Company Ltd.",
+      "industry": "Automobile and Auto Components",
+      "close": 4250.0,
+      "daily_rsi": 42.94,
+      "weekly_rsi": 52.91,
+      "monthly_rsi": 64.62,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -6.6,
+      "rs_3m_pct": -5.51,
+      "matched_universes": [
+        "Nifty Next 50",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 64.62 > 60; Weekly 52.91 > 50; Daily 42.94 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "SHYAMMETL",
+      "name": "Shyam Metalics and Energy Ltd.",
+      "industry": "Capital Goods",
+      "close": 1250.7,
+      "daily_rsi": 39.92,
+      "weekly_rsi": 60.19,
+      "monthly_rsi": 69.19,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -3.27,
+      "rs_3m_pct": 4.81,
+      "matched_universes": [
+        "Nifty Smallcap 250",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 69.19 > 60; Weekly 60.19 > 50; Daily 39.92 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "ANURAS",
+      "name": "Anupam Rasayan India Ltd.",
+      "industry": "Chemicals",
+      "close": 1320.0,
+      "daily_rsi": 41.45,
+      "weekly_rsi": 54.57,
+      "monthly_rsi": 60.31,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -0.34,
+      "rs_3m_pct": 2.32,
+      "matched_universes": [
+        "Nifty Smallcap 250",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 60.31 > 60; Weekly 54.57 > 50; Daily 41.45 in 38-43; Monthly closes 61 >= 15"
+    }
+  ],
+  "momentum_matches": [
+    {
+      "symbol": "SHYAMMETL",
+      "name": "Shyam Metalics and Energy Ltd.",
+      "industry": "Capital Goods",
+      "close": 1250.7,
+      "daily_rsi": 39.92,
+      "weekly_rsi": 60.19,
+      "monthly_rsi": 69.19,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -3.27,
+      "rs_3m_pct": 4.81,
+      "matched_universes": [
+        "Nifty Smallcap 250",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 69.19 > 55; Weekly 60.19 > 60; Daily 39.92 in 38-43; Monthly closes 61 >= 15; 3M RS +4.81% > 0%"
+    }
+  ]
+}

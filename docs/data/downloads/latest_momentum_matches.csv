@@ -1,2 +1,2 @@
 Symbol,Name,Industry,Close,Date,Daily_RSI,Weekly_RSI,Monthly_RSI,Monthly_Closes,Momentum_1M_Pct,RS_3M_Pct,Matched_Universes,Criteria,Screen
-SHYAMMETL,Shyam Metalics and Energy Ltd.,Capital Goods,1258.0,2026-12-24,41.31,61.12,69.76,61,-2.64,6.62,Nifty Smallcap 250; Nifty 500,Monthly 69.76 > 55; Weekly 61.12 > 60; Daily 41.31 in 38-43; Monthly closes 61 >= 15; 3M RS +6.62% > 0%,momentum
+SHYAMMETL,Shyam Metalics and Energy Ltd.,Capital Goods,1250.7,2026-12-28,39.92,60.19,69.19,61,-3.27,4.81,Nifty Smallcap 250; Nifty 500,Monthly 69.19 > 55; Weekly 60.19 > 60; Daily 39.92 in 38-43; Monthly closes 61 >= 15; 3M RS +4.81% > 0%,momentum
