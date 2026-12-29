@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-30T02:24:45+05:30",
+  "source": "NSE public archive: sec_bhavdata_full (EQ) + ind_close_all index closes",
+  "counts": {
+    "gfs": 7,
+    "momentum": 1
+  },
+  "gfs_matches": [
+    {
+      "symbol": "ADANIPORTS",
+      "name": "Adani Ports and Special Economic Zone Ltd.",
+      "industry": "Services",
+      "close": 1820.0,
+      "daily_rsi": 42.34,
+      "weekly_rsi": 52.65,
+      "monthly_rsi": 62.31,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -3.19,
+      "rs_3m_pct": -7.65,
+      "matched_universes": [
+        "Nifty 50",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 62.31 > 60; Weekly 52.65 > 50; Daily 42.34 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "APOLLO",
+      "name": "Apollo Micro Systems Ltd.",
+      "industry": "Capital Goods",
+      "close": 410.85,
+      "daily_rsi": 40.65,
+      "weekly_rsi": 51.97,
+      "monthly_rsi": 64.09,
+      "monthly_closes": 56,
+      "momentum_1m_pct": -5.66,
+      "rs_3m_pct": -6.63,
+      "matched_universes": [
+        "Nifty Microcap 250"
+      ],
+      "criteria": "Monthly 64.09 > 60; Weekly 51.97 > 50; Daily 40.65 in 38-43; Monthly closes 56 >= 15"
+    },
+    {
+      "symbol": "ENTERO",
+      "name": "Entero Healthcare Solutions Ltd.",
+      "industry": "Consumer Services",
+      "close": 1683.3,
+      "daily_rsi": 41.59,
+      "weekly_rsi": 53.22,
+      "monthly_rsi": 61.2,
+      "monthly_closes": 35,
+      "momentum_1m_pct": -7.68,
+      "rs_3m_pct": -18.71,
+      "matched_universes": [
+        "Nifty Microcap 250"
+      ],
+      "criteria": "Monthly 61.20 > 60; Weekly 53.22 > 50; Daily 41.59 in 38-43; Monthly closes 35 >= 15"
+    },
+    {
+      "symbol": "NEOGEN",
+      "name": "NEOGEN CHEMICALS LTD.",
+      "industry": "Chemicals",
+      "close": 2509.2,
+      "daily_rsi": 38.9,
+      "weekly_rsi": 53.87,
+      "monthly_rsi": 60.32,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -12.6,
+      "rs_3m_pct": -1.72,
+      "matched_universes": [
+        "Nifty Microcap 250"
+      ],
+      "criteria": "Monthly 60.32 > 60; Weekly 53.87 > 50; Daily 38.90 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "PAYTM",
+      "name": "One 97 Communications Ltd.",
+      "industry": "Financial Services",
+      "close": 1624.8,
+      "daily_rsi": 40.86,
+      "weekly_rsi": 51.89,
+      "monthly_rsi": 62.44,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -6.72,
+      "rs_3m_pct": -15.97,
+      "matched_universes": [
+        "Nifty Midcap 150",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 62.44 > 60; Weekly 51.89 > 50; Daily 40.86 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "SHYAMMETL",
+      "name": "Shyam Metalics and Energy Ltd.",
+      "industry": "Capital Goods",
+      "close": 1241.5,
+      "daily_rsi": 38.18,
+      "weekly_rsi": 59.06,
+      "monthly_rsi": 68.49,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -4.9,
+      "rs_3m_pct": 3.49,
+      "matched_universes": [
+        "Nifty Smallcap 250",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 68.49 > 60; Weekly 59.06 > 50; Daily 38.18 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "PVRINOX",
+      "name": "PVR INOX Ltd.",
+      "industry": "Media Entertainment & Publication",
+      "close": 1577.5,
+      "daily_rsi": 41.54,
+      "weekly_rsi": 64.11,
+      "monthly_rsi": 63.54,
+      "monthly_closes": 44,
+      "momentum_1m_pct": -6.05,
+      "rs_3m_pct": 15.94,
+      "matched_universes": [
+        "Nifty Smallcap 250",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 63.54 > 60; Weekly 64.11 > 50; Daily 41.54 in 38-43; Monthly closes 44 >= 15"
+    }
+  ],
+  "momentum_matches": [
+    {
+      "symbol": "PVRINOX",
+      "name": "PVR INOX Ltd.",
+      "industry": "Media Entertainment & Publication",
+      "close": 1577.5,
+      "daily_rsi": 41.54,
+      "weekly_rsi": 64.11,
+      "monthly_rsi": 63.54,
+      "monthly_closes": 44,
+      "momentum_1m_pct": -6.05,
+      "rs_3m_pct": 15.94,
+      "matched_universes": [
+        "Nifty Smallcap 250",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 63.54 > 55; Weekly 64.11 > 60; Daily 41.54 in 38-43; Monthly closes 44 >= 15; 3M RS +15.94% > 0%"
+    }
+  ]
+}

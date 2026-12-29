@@ -1,0 +1,8 @@
+Symbol,Name,Industry,Close,Date,Daily_RSI,Weekly_RSI,Monthly_RSI,Monthly_Closes,Momentum_1M_Pct,RS_3M_Pct,Matched_Universes,Criteria,Screen
+ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1820.0,2026-12-29,42.34,52.65,62.31,61,-3.19,-7.65,Nifty 50; Nifty 500,Monthly 62.31 > 60; Weekly 52.65 > 50; Daily 42.34 in 38-43; Monthly closes 61 >= 15,gfs
+APOLLO,Apollo Micro Systems Ltd.,Capital Goods,410.85,2026-12-29,40.65,51.97,64.09,56,-5.66,-6.63,Nifty Microcap 250,Monthly 64.09 > 60; Weekly 51.97 > 50; Daily 40.65 in 38-43; Monthly closes 56 >= 15,gfs
+ENTERO,Entero Healthcare Solutions Ltd.,Consumer Services,1683.3,2026-12-29,41.59,53.22,61.2,35,-7.68,-18.71,Nifty Microcap 250,Monthly 61.20 > 60; Weekly 53.22 > 50; Daily 41.59 in 38-43; Monthly closes 35 >= 15,gfs
+NEOGEN,NEOGEN CHEMICALS LTD.,Chemicals,2509.2,2026-12-29,38.9,53.87,60.32,61,-12.6,-1.72,Nifty Microcap 250,Monthly 60.32 > 60; Weekly 53.87 > 50; Daily 38.90 in 38-43; Monthly closes 61 >= 15,gfs
+PAYTM,One 97 Communications Ltd.,Financial Services,1624.8,2026-12-29,40.86,51.89,62.44,61,-6.72,-15.97,Nifty Midcap 150; Nifty 500,Monthly 62.44 > 60; Weekly 51.89 > 50; Daily 40.86 in 38-43; Monthly closes 61 >= 15,gfs
+SHYAMMETL,Shyam Metalics and Energy Ltd.,Capital Goods,1241.5,2026-12-29,38.18,59.06,68.49,61,-4.9,3.49,Nifty Smallcap 250; Nifty 500,Monthly 68.49 > 60; Weekly 59.06 > 50; Daily 38.18 in 38-43; Monthly closes 61 >= 15,gfs
+PVRINOX,PVR INOX Ltd.,Media Entertainment & Publication,1577.5,2026-12-29,41.54,64.11,63.54,44,-6.05,15.94,Nifty Smallcap 250; Nifty 500,Monthly 63.54 > 60; Weekly 64.11 > 50; Daily 41.54 in 38-43; Monthly closes 44 >= 15,gfs
