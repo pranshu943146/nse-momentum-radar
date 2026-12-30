@@ -1,2 +1,2 @@
 Symbol,Name,Industry,Close,Date,Daily_RSI,Weekly_RSI,Monthly_RSI,Monthly_Closes,Momentum_1M_Pct,RS_3M_Pct,Matched_Universes,Criteria,Screen
-PVRINOX,PVR INOX Ltd.,Media Entertainment & Publication,1577.5,2026-12-29,41.54,64.11,63.54,44,-6.05,15.94,Nifty Smallcap 250; Nifty 500,Monthly 63.54 > 55; Weekly 64.11 > 60; Daily 41.54 in 38-43; Monthly closes 44 >= 15; 3M RS +15.94% > 0%,momentum
+SHYAMMETL,Shyam Metalics and Energy Ltd.,Capital Goods,1254.3,2026-12-30,41.97,60.64,69.47,61,-4.91,7.16,Nifty Smallcap 250; Nifty 500,Monthly 69.47 > 55; Weekly 60.64 > 60; Daily 41.97 in 38-43; Monthly closes 61 >= 15; 3M RS +7.16% > 0%,momentum

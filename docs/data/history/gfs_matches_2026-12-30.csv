@@ -1,0 +1,11 @@
+Symbol,Name,Industry,Close,Date,Daily_RSI,Weekly_RSI,Monthly_RSI,Monthly_Closes,Momentum_1M_Pct,RS_3M_Pct,Matched_Universes,Criteria,Screen
+JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1286.8,2026-12-30,42.3,51.03,60.42,61,-3.42,-7.61,Nifty 50; Nifty 500,Monthly 60.42 > 60; Weekly 51.03 > 50; Daily 42.30 in 38-43; Monthly closes 61 >= 15,gfs
+STYLAMIND,Stylam Industries Ltd.,Consumer Durables,3152.1,2026-12-30,42.32,50.01,63.93,61,-1.13,-14.82,Nifty Microcap 250,Monthly 63.93 > 60; Weekly 50.01 > 50; Daily 42.32 in 38-43; Monthly closes 61 >= 15,gfs
+ENTERO,Entero Healthcare Solutions Ltd.,Consumer Services,1671.2,2026-12-30,40.4,52.61,60.78,35,-9.11,-16.64,Nifty Microcap 250,Monthly 60.78 > 60; Weekly 52.61 > 50; Daily 40.40 in 38-43; Monthly closes 35 >= 15,gfs
+NEOGEN,NEOGEN CHEMICALS LTD.,Chemicals,2495.5,2026-12-30,38.26,53.39,60.07,61,-14.95,-3.75,Nifty Microcap 250,Monthly 60.07 > 60; Weekly 53.39 > 50; Daily 38.26 in 38-43; Monthly closes 61 >= 15,gfs
+BHEL,Bharat Heavy Electricals Ltd.,Capital Goods,426.0,2026-12-30,41.94,53.28,65.6,61,-1.96,-6.69,Nifty Midcap 150; Nifty 500,Monthly 65.60 > 60; Weekly 53.28 > 50; Daily 41.94 in 38-43; Monthly closes 61 >= 15,gfs
+ABCAPITAL,Aditya Birla Capital Ltd.,Financial Services,395.1,2026-12-30,40.42,50.98,62.09,61,-7.5,-7.07,Nifty Midcap 150; Nifty 500,Monthly 62.09 > 60; Weekly 50.98 > 50; Daily 40.42 in 38-43; Monthly closes 61 >= 15,gfs
+MAHABANK,Bank of Maharashtra,Financial Services,87.5,2026-12-30,41.12,50.63,60.69,61,-11.53,-5.29,Nifty Midcap 150; Nifty 500,Monthly 60.69 > 60; Weekly 50.63 > 50; Daily 41.12 in 38-43; Monthly closes 61 >= 15,gfs
+HAL,Hindustan Aeronautics Ltd.,Capital Goods,5247.5,2026-12-30,42.54,57.04,61.45,61,-0.51,0.95,Nifty Next 50; Nifty 500,Monthly 61.45 > 60; Weekly 57.04 > 50; Daily 42.54 in 38-43; Monthly closes 61 >= 15,gfs
+SHYAMMETL,Shyam Metalics and Energy Ltd.,Capital Goods,1254.3,2026-12-30,41.97,60.64,69.47,61,-4.91,7.16,Nifty Smallcap 250; Nifty 500,Monthly 69.47 > 60; Weekly 60.64 > 50; Daily 41.97 in 38-43; Monthly closes 61 >= 15,gfs
+AZAD,Azad Engineering Ltd.,Capital Goods,2538.5,2026-12-30,41.69,51.03,63.42,37,4.05,-15.32,Nifty Smallcap 250; Nifty 500,Monthly 63.42 > 60; Weekly 51.03 > 50; Daily 41.69 in 38-43; Monthly closes 37 >= 15,gfs

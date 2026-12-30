@@ -1,7 +1,33 @@
 {
-  "as_of": "2026-12-29",
-  "updated_at": "2026-12-30T02:24:45+05:30",
+  "as_of": "2026-12-30",
+  "updated_at": "2026-12-31T05:16:40+05:30",
   "dates": [
+    {
+      "date": "2026-12-30",
+      "generated_at": "2026-12-31T05:16:40+05:30",
+      "gfs_count": 10,
+      "momentum_count": 1,
+      "gfs_symbols": [
+        "JSWSTEEL",
+        "STYLAMIND",
+        "ENTERO",
+        "NEOGEN",
+        "BHEL",
+        "ABCAPITAL",
+        "MAHABANK",
+        "HAL",
+        "SHYAMMETL",
+        "AZAD"
+      ],
+      "momentum_symbols": [
+        "SHYAMMETL"
+      ],
+      "files": {
+        "json": "history/2026-12-30.json",
+        "gfs_csv": "history/gfs_matches_2026-12-30.csv",
+        "momentum_csv": "history/momentum_matches_2026-12-30.csv"
+      }
+    },
     {
       "date": "2026-12-29",
       "generated_at": "2026-12-30T02:24:45+05:30",

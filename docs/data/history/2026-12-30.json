@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-31T05:16:40+05:30",
+  "source": "NSE public archive: sec_bhavdata_full (EQ) + ind_close_all index closes",
+  "counts": {
+    "gfs": 10,
+    "momentum": 1
+  },
+  "gfs_matches": [
+    {
+      "symbol": "JSWSTEEL",
+      "name": "JSW Steel Ltd.",
+      "industry": "Metals & Mining",
+      "close": 1286.8,
+      "daily_rsi": 42.3,
+      "weekly_rsi": 51.03,
+      "monthly_rsi": 60.42,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -3.42,
+      "rs_3m_pct": -7.61,
+      "matched_universes": [
+        "Nifty 50",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 60.42 > 60; Weekly 51.03 > 50; Daily 42.30 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "STYLAMIND",
+      "name": "Stylam Industries Ltd.",
+      "industry": "Consumer Durables",
+      "close": 3152.1,
+      "daily_rsi": 42.32,
+      "weekly_rsi": 50.01,
+      "monthly_rsi": 63.93,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -1.13,
+      "rs_3m_pct": -14.82,
+      "matched_universes": [
+        "Nifty Microcap 250"
+      ],
+      "criteria": "Monthly 63.93 > 60; Weekly 50.01 > 50; Daily 42.32 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "ENTERO",
+      "name": "Entero Healthcare Solutions Ltd.",
+      "industry": "Consumer Services",
+      "close": 1671.2,
+      "daily_rsi": 40.4,
+      "weekly_rsi": 52.61,
+      "monthly_rsi": 60.78,
+      "monthly_closes": 35,
+      "momentum_1m_pct": -9.11,
+      "rs_3m_pct": -16.64,
+      "matched_universes": [
+        "Nifty Microcap 250"
+      ],
+      "criteria": "Monthly 60.78 > 60; Weekly 52.61 > 50; Daily 40.40 in 38-43; Monthly closes 35 >= 15"
+    },
+    {
+      "symbol": "NEOGEN",
+      "name": "NEOGEN CHEMICALS LTD.",
+      "industry": "Chemicals",
+      "close": 2495.5,
+      "daily_rsi": 38.26,
+      "weekly_rsi": 53.39,
+      "monthly_rsi": 60.07,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -14.95,
+      "rs_3m_pct": -3.75,
+      "matched_universes": [
+        "Nifty Microcap 250"
+      ],
+      "criteria": "Monthly 60.07 > 60; Weekly 53.39 > 50; Daily 38.26 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "BHEL",
+      "name": "Bharat Heavy Electricals Ltd.",
+      "industry": "Capital Goods",
+      "close": 426.0,
+      "daily_rsi": 41.94,
+      "weekly_rsi": 53.28,
+      "monthly_rsi": 65.6,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -1.96,
+      "rs_3m_pct": -6.69,
+      "matched_universes": [
+        "Nifty Midcap 150",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 65.60 > 60; Weekly 53.28 > 50; Daily 41.94 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "name": "Aditya Birla Capital Ltd.",
+      "industry": "Financial Services",
+      "close": 395.1,
+      "daily_rsi": 40.42,
+      "weekly_rsi": 50.98,
+      "monthly_rsi": 62.09,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -7.5,
+      "rs_3m_pct": -7.07,
+      "matched_universes": [
+        "Nifty Midcap 150",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 62.09 > 60; Weekly 50.98 > 50; Daily 40.42 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "MAHABANK",
+      "name": "Bank of Maharashtra",
+      "industry": "Financial Services",
+      "close": 87.5,
+      "daily_rsi": 41.12,
+      "weekly_rsi": 50.63,
+      "monthly_rsi": 60.69,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -11.53,
+      "rs_3m_pct": -5.29,
+      "matched_universes": [
+        "Nifty Midcap 150",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 60.69 > 60; Weekly 50.63 > 50; Daily 41.12 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "HAL",
+      "name": "Hindustan Aeronautics Ltd.",
+      "industry": "Capital Goods",
+      "close": 5247.5,
+      "daily_rsi": 42.54,
+      "weekly_rsi": 57.04,
+      "monthly_rsi": 61.45,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -0.51,
+      "rs_3m_pct": 0.95,
+      "matched_universes": [
+        "Nifty Next 50",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 61.45 > 60; Weekly 57.04 > 50; Daily 42.54 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "SHYAMMETL",
+      "name": "Shyam Metalics and Energy Ltd.",
+      "industry": "Capital Goods",
+      "close": 1254.3,
+      "daily_rsi": 41.97,
+      "weekly_rsi": 60.64,
+      "monthly_rsi": 69.47,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -4.91,
+      "rs_3m_pct": 7.16,
+      "matched_universes": [
+        "Nifty Smallcap 250",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 69.47 > 60; Weekly 60.64 > 50; Daily 41.97 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "AZAD",
+      "name": "Azad Engineering Ltd.",
+      "industry": "Capital Goods",
+      "close": 2538.5,
+      "daily_rsi": 41.69,
+      "weekly_rsi": 51.03,
+      "monthly_rsi": 63.42,
+      "monthly_closes": 37,
+      "momentum_1m_pct": 4.05,
+      "rs_3m_pct": -15.32,
+      "matched_universes": [
+        "Nifty Smallcap 250",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 63.42 > 60; Weekly 51.03 > 50; Daily 41.69 in 38-43; Monthly closes 37 >= 15"
+    }
+  ],
+  "momentum_matches": [
+    {
+      "symbol": "SHYAMMETL",
+      "name": "Shyam Metalics and Energy Ltd.",
+      "industry": "Capital Goods",
+      "close": 1254.3,
+      "daily_rsi": 41.97,
+      "weekly_rsi": 60.64,
+      "monthly_rsi": 69.47,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -4.91,
+      "rs_3m_pct": 7.16,
+      "matched_universes": [
+        "Nifty Smallcap 250",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 69.47 > 55; Weekly 60.64 > 60; Daily 41.97 in 38-43; Monthly closes 61 >= 15; 3M RS +7.16% > 0%"
+    }
+  ]
+}
