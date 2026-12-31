@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2027-01-01T02:08:31+05:30",
+  "source": "NSE public archive: sec_bhavdata_full (EQ) + ind_close_all index closes",
+  "counts": {
+    "gfs": 6,
+    "momentum": 0
+  },
+  "gfs_matches": [
+    {
+      "symbol": "SGMART",
+      "name": "SG Mart Ltd.",
+      "industry": "Metals & Mining",
+      "close": 794.75,
+      "daily_rsi": 42.73,
+      "weekly_rsi": 51.85,
+      "monthly_rsi": 77.64,
+      "monthly_closes": 16,
+      "momentum_1m_pct": -8.47,
+      "rs_3m_pct": -2.16,
+      "matched_universes": [
+        "Nifty Microcap 250"
+      ],
+      "criteria": "Monthly 77.64 > 60; Weekly 51.85 > 50; Daily 42.73 in 38-43; Monthly closes 16 >= 15"
+    },
+    {
+      "symbol": "APOLLO",
+      "name": "Apollo Micro Systems Ltd.",
+      "industry": "Capital Goods",
+      "close": 406.2,
+      "daily_rsi": 38.5,
+      "weekly_rsi": 51.15,
+      "monthly_rsi": 63.45,
+      "monthly_closes": 56,
+      "momentum_1m_pct": -7.15,
+      "rs_3m_pct": -11.62,
+      "matched_universes": [
+        "Nifty Microcap 250"
+      ],
+      "criteria": "Monthly 63.45 > 60; Weekly 51.15 > 50; Daily 38.50 in 38-43; Monthly closes 56 >= 15"
+    },
+    {
+      "symbol": "ENTERO",
+      "name": "Entero Healthcare Solutions Ltd.",
+      "industry": "Consumer Services",
+      "close": 1669.9,
+      "daily_rsi": 40.27,
+      "weekly_rsi": 52.54,
+      "monthly_rsi": 60.74,
+      "monthly_closes": 35,
+      "momentum_1m_pct": -9.1,
+      "rs_3m_pct": -17.82,
+      "matched_universes": [
+        "Nifty Microcap 250"
+      ],
+      "criteria": "Monthly 60.74 > 60; Weekly 52.54 > 50; Daily 40.27 in 38-43; Monthly closes 35 >= 15"
+    },
+    {
+      "symbol": "SHYAMMETL",
+      "name": "Shyam Metalics and Energy Ltd.",
+      "industry": "Capital Goods",
+      "close": 1243.6,
+      "daily_rsi": 39.77,
+      "weekly_rsi": 59.31,
+      "monthly_rsi": 68.65,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -10.55,
+      "rs_3m_pct": 5.26,
+      "matched_universes": [
+        "Nifty Smallcap 250",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 68.65 > 60; Weekly 59.31 > 50; Daily 39.77 in 38-43; Monthly closes 61 >= 15"
+    },
+    {
+      "symbol": "AZAD",
+      "name": "Azad Engineering Ltd.",
+      "industry": "Capital Goods",
+      "close": 2552.0,
+      "daily_rsi": 42.85,
+      "weekly_rsi": 51.49,
+      "monthly_rsi": 63.6,
+      "monthly_closes": 37,
+      "momentum_1m_pct": -0.4,
+      "rs_3m_pct": -17.39,
+      "matched_universes": [
+        "Nifty Smallcap 250",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 63.60 > 60; Weekly 51.49 > 50; Daily 42.85 in 38-43; Monthly closes 37 >= 15"
+    },
+    {
+      "symbol": "GESHIP",
+      "name": "Great Eastern Shipping Co. Ltd.",
+      "industry": "Services",
+      "close": 1510.6,
+      "daily_rsi": 42.64,
+      "weekly_rsi": 51.61,
+      "monthly_rsi": 61.64,
+      "monthly_closes": 61,
+      "momentum_1m_pct": -7.17,
+      "rs_3m_pct": -12.59,
+      "matched_universes": [
+        "Nifty Smallcap 250",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 61.64 > 60; Weekly 51.61 > 50; Daily 42.64 in 38-43; Monthly closes 61 >= 15"
+    }
+  ],
+  "momentum_matches": []
+}

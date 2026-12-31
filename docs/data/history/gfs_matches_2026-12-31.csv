@@ -1,0 +1,7 @@
+Symbol,Name,Industry,Close,Date,Daily_RSI,Weekly_RSI,Monthly_RSI,Monthly_Closes,Momentum_1M_Pct,RS_3M_Pct,Matched_Universes,Criteria,Screen
+SGMART,SG Mart Ltd.,Metals & Mining,794.75,2026-12-31,42.73,51.85,77.64,16,-8.47,-2.16,Nifty Microcap 250,Monthly 77.64 > 60; Weekly 51.85 > 50; Daily 42.73 in 38-43; Monthly closes 16 >= 15,gfs
+APOLLO,Apollo Micro Systems Ltd.,Capital Goods,406.2,2026-12-31,38.5,51.15,63.45,56,-7.15,-11.62,Nifty Microcap 250,Monthly 63.45 > 60; Weekly 51.15 > 50; Daily 38.50 in 38-43; Monthly closes 56 >= 15,gfs
+ENTERO,Entero Healthcare Solutions Ltd.,Consumer Services,1669.9,2026-12-31,40.27,52.54,60.74,35,-9.1,-17.82,Nifty Microcap 250,Monthly 60.74 > 60; Weekly 52.54 > 50; Daily 40.27 in 38-43; Monthly closes 35 >= 15,gfs
+SHYAMMETL,Shyam Metalics and Energy Ltd.,Capital Goods,1243.6,2026-12-31,39.77,59.31,68.65,61,-10.55,5.26,Nifty Smallcap 250; Nifty 500,Monthly 68.65 > 60; Weekly 59.31 > 50; Daily 39.77 in 38-43; Monthly closes 61 >= 15,gfs
+AZAD,Azad Engineering Ltd.,Capital Goods,2552.0,2026-12-31,42.85,51.49,63.6,37,-0.4,-17.39,Nifty Smallcap 250; Nifty 500,Monthly 63.60 > 60; Weekly 51.49 > 50; Daily 42.85 in 38-43; Monthly closes 37 >= 15,gfs
+GESHIP,Great Eastern Shipping Co. Ltd.,Services,1510.6,2026-12-31,42.64,51.61,61.64,61,-7.17,-12.59,Nifty Smallcap 250; Nifty 500,Monthly 61.64 > 60; Weekly 51.61 > 50; Daily 42.64 in 38-43; Monthly closes 61 >= 15,gfs
