@@ -1,0 +1,45 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-02T02:27:38+05:30",
+  "source": "NSE public archive: sec_bhavdata_full (EQ) + ind_close_all index closes",
+  "counts": {
+    "gfs": 2,
+    "momentum": 0
+  },
+  "gfs_matches": [
+    {
+      "symbol": "SGMART",
+      "name": "SG Mart Ltd.",
+      "industry": "Metals & Mining",
+      "close": 793.9,
+      "daily_rsi": 42.54,
+      "weekly_rsi": 51.77,
+      "monthly_rsi": 77.54,
+      "monthly_closes": 17,
+      "momentum_1m_pct": -2.29,
+      "rs_3m_pct": -6.25,
+      "matched_universes": [
+        "Nifty Microcap 250"
+      ],
+      "criteria": "Monthly 77.54 > 60; Weekly 51.77 > 50; Daily 42.54 in 38-43; Monthly closes 17 >= 15"
+    },
+    {
+      "symbol": "GESHIP",
+      "name": "Great Eastern Shipping Co. Ltd.",
+      "industry": "Services",
+      "close": 1489.4,
+      "daily_rsi": 40.5,
+      "weekly_rsi": 50.23,
+      "monthly_rsi": 60.47,
+      "monthly_closes": 62,
+      "momentum_1m_pct": -10.4,
+      "rs_3m_pct": -14.41,
+      "matched_universes": [
+        "Nifty Smallcap 250",
+        "Nifty 500"
+      ],
+      "criteria": "Monthly 60.47 > 60; Weekly 50.23 > 50; Daily 40.50 in 38-43; Monthly closes 62 >= 15"
+    }
+  ],
+  "momentum_matches": []
+}

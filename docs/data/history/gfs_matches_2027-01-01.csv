@@ -1,0 +1,3 @@
+Symbol,Name,Industry,Close,Date,Daily_RSI,Weekly_RSI,Monthly_RSI,Monthly_Closes,Momentum_1M_Pct,RS_3M_Pct,Matched_Universes,Criteria,Screen
+SGMART,SG Mart Ltd.,Metals & Mining,793.9,2027-01-01,42.54,51.77,77.54,17,-2.29,-6.25,Nifty Microcap 250,Monthly 77.54 > 60; Weekly 51.77 > 50; Daily 42.54 in 38-43; Monthly closes 17 >= 15,gfs
+GESHIP,Great Eastern Shipping Co. Ltd.,Services,1489.4,2027-01-01,40.5,50.23,60.47,62,-10.4,-14.41,Nifty Smallcap 250; Nifty 500,Monthly 60.47 > 60; Weekly 50.23 > 50; Daily 40.50 in 38-43; Monthly closes 62 >= 15,gfs
